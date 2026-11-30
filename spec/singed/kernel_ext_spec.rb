@@ -56,7 +56,7 @@ describe Kernel do
       Object.new.flamegraph(open: false, io:) do
       end
 
-      expect(flamegraph).to_not have_received(:open)
+      expect(flamegraph).not_to have_received(:open)
     end
   end
 end

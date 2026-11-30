@@ -21,3 +21,10 @@ AllCops:
   TargetRubyVersion: 3.3
   Exclude:
     - 'vendor/**/*'
+
+RSpec/NotToNot:
+  Enabled: true
+
+Style/StringLiterals:
+  Enabled: true
+  EnforcedStyle: double_quotes
